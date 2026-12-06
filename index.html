@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprimir imágenes · Gratis</title>
+<meta name="description" content="Comprime fotos, cámbialas a JPG o WebP y júntalas en un PDF, todo en tu celular. No se suben a ningún servidor. Gratis y sin registro.">
+<meta name="theme-color" content="#070b16">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Comprimir imágenes">
+<meta property="og:description" content="Comprime fotos, cámbialas a JPG o WebP y júntalas en un PDF, todo en tu celular. No se suben a ningún servidor. Gratis y sin registro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://voszius.github.io/comprimir-imagenes/">
+<meta property="og:image" content="https://voszius.github.io/comprimir-imagenes/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Comprimir imágenes">
+<meta name="twitter:description" content="Comprime fotos, cámbialas a JPG o WebP y júntalas en un PDF, todo en tu celular. No se suben a ningún servidor. Gratis y sin registro.">
+<meta name="twitter:image" content="https://voszius.github.io/comprimir-imagenes/og.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+<div class="app">
+  <header class="head">
+    <div class="topbar">
+      <p class="kicker">Privado · En tu celular</p>
+    </div>
+    <h1>Comprime tus fotos sin subirlas a ningún lado</h1>
+    <p>Suelta las imágenes, elige la calidad y descárgalas más livianas, o <b>únelas en un PDF</b>. Ideal cuando un formulario te pide un archivo de pocos KB.</p>
+    <p class="privacy">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <span><b>Gratis, sin registro y sin claves.</b> Tus datos se quedan en tu celular. Nada se envía a nuestros servidores.</span>
+    </p>
+  </header>
+  <main id="principal" tabindex="-1">
+
+    <section class="card">
+      <h2>Suelta tus fotos aquí</h2>
+      <p class="sub">No se suben a internet. Sirve para formularios, WhatsApp o publicaciones. También puedes unirlas en un PDF.</p>
+      <label class="drop" id="drop" for="files">Toca para elegir o suelta las imágenes</label>
+      <input id="files" type="file" accept="image/*" multiple hidden>
+      <div class="row" style="margin-top:14px">
+        <div class="field">
+          <label for="quality">Calidad (<span id="qv">80</span>%)</label>
+          <input id="quality" type="range" min="40" max="95" value="80" style="width:100%">
+        </div>
+        <div class="field">
+          <label for="maxw">Ancho máximo (px)</label>
+          <input id="maxw" type="text" inputmode="numeric" value="1920">
+        </div>
+        <div class="field">
+          <label for="fmt">Formato</label>
+          <select id="fmt">
+            <option value="image/jpeg">JPG</option>
+            <option value="image/webp">WebP</option>
+            <option value="image/png">PNG</option>
+          </select>
+        </div>
+      </div>
+      <div class="actions" style="margin-top:12px">
+        <button type="button" class="btn primary" id="btn-all">Descargar todas</button>
+        <button type="button" class="btn" id="btn-pdf">Unir en un PDF</button>
+        <button type="button" class="btn danger" id="btn-clear">Quitar todas</button>
+      </div>
+    </section>
+    <div id="list" class="grid" style="margin-top:14px"></div>
+
+  </main>
+  <footer class="foot">
+    <nav class="family" aria-label="Otras herramientas gratis">
+      <a href="https://voszius.github.io/planificador-deudas/">Salir de deudas</a>
+        <a href="https://voszius.github.io/cotizador-envios-colombia/">Cotizar envíos</a>
+        <a href="https://voszius.github.io/liquidacion-laboral-colombia/">Liquidación laboral</a>
+        <a href="https://voszius.github.io/cuenta-de-cobro/">Cuenta de cobro</a>
+        <a href="https://voszius.github.io/precio-de-venta/">Precio de venta</a>
+        <a href="https://voszius.github.io/ciclos-de-sueno/">Ciclos de sueño</a>
+        <a href="https://voszius.github.io/catalogo-whatsapp/">Catálogo WhatsApp</a>
+        <a href="https://voszius.github.io/conversor-latam/">Convertir monedas</a>
+        <a href="https://voszius.github.io/dividir-cuenta/">Dividir la cuenta</a>
+        <a href="https://voszius.github.io/calculadora-credito/">Créditos e intereses</a>
+        <a href="https://voszius.github.io/hoja-de-vida/">Hoja de vida</a>
+    </nav>
+    <p>Gratis para siempre · Tus datos se quedan en tu celular · Hecho por <a href="https://github.com/voszius">Kevin Prado</a> · <a href="https://github.com/voszius/comprimir-imagenes">Código en GitHub</a></p>
+  </footer>
+</div>
+<script src="common.js"></script>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

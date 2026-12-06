@@ -1,0 +1,18 @@
+{
+  "name": "Comprimir imágenes",
+  "short_name": "Comprimir imágenes",
+  "description": "Comprime fotos, cámbialas a JPG o WebP y júntalas en un PDF, todo en tu celular. No se suben a ningún servidor. Gratis y sin registro.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#02040a",
+  "theme_color": "#070b16",
+  "lang": "es-CO",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
